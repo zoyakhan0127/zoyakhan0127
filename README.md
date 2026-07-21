@@ -1,4 +1,4 @@
-# Hi there, I'm Zoya Khan! 👋
+# Hi there 👋
 
 ### 👩‍💻 About Me
 
@@ -15,13 +15,13 @@ I believe in building by doing, which has driven me to develop a wide range of h
 
 ---
 
-### 🛠️ Tools & Technologies I Use
+### 🛠️ Tools & Technologies 
 *   **Languages:** C++, SQL, Python, Javascript
 *   **Concepts & Paradigms:** Relational Database Design (1NF/2NF/3NF), Data Structures & Algorithms, Automata Theory
 *   **Tools & design:** VS code, Canva, Cisco, DosBox
 ---
 
-### 📬 How to Reach Me
+### 📬 How to Reach 
 *   **LinkedIn:** www.linkedin.com/in/zoya-khan-b13b8b329
 *   **Email:** zoya.com.246@gmail.com
 
